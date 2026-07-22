@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#EEF2F8</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_elevated">#E4EAF5</color>
+
+    <color name="accent_blue">#1447CC</color>
+    <color name="accent_blue_dim">#D6E4FF</color>
+    <color name="accent_blue_dark">#0F3499</color>
+    <color name="accent_blue_light">#E8EFFD</color>
+
+    <color name="text_primary">#0D1117</color>
+    <color name="text_secondary">#3D4A5C</color>
+    <color name="text_hint">#7A8899</color>
+
+    <color name="error_red">#CC1414</color>
+    <color name="error_bg">#FEE2E2</color>
+
+    <color name="shared_tint">#6B21A8</color>
+    <color name="shared_dim">#F5F0FF</color>
+    <color name="shared_border">#C084FC</color>
+
+    <color name="pinned_bg">#FFF7ED</color>
+    <color name="pinned_border">#F97316</color>
+    <color name="pinned_tint">#EA580C</color>
+
+    <color name="camera_color">#1447CC</color>
+    <color name="upload_color">#0F3499</color>
+    <color name="folder_color">#475569</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#D1D9E6</color>
+    <color name="success_green">#166534</color>
+    <color name="success_bg">#DCFCE7</color>
+</resources>

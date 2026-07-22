@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#EEF2F8">
+
+    <!-- ★ FAVORITOS ★ -->
+    <LinearLayout
+        android:id="@+id/section_pinned"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:visibility="gone">
+
+        <!-- Cabecera naranja -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:background="#FFF7ED">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="⭐  MIS FAVORITOS"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#EA580C"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mantén pulsado para quitar"
+                android:textSize="12sp"
+                android:textColor="#C2805A"/>
+        </LinearLayout>
+
+        <!-- Cards de favoritos -->
+        <LinearLayout
+            android:id="@+id/ll_pinned_cards"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"/>
+
+        <!-- Línea separadora azul -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="#1447CC"/>
+    </LinearLayout>
+
+    <!-- Título sección archivos -->
+    <TextView
+        android:id="@+id/tv_files_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📂  MIS CARPETAS Y ARCHIVOS"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.04"
+        android:textColor="#1447CC"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="10dp"/>
+
+</LinearLayout>
